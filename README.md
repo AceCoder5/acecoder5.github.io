@@ -9,3 +9,5 @@ This site will be a storefront for **modular, easy-to-use, zero-bloat code snipp
 * **Zero-bloat focus:** clean, lightweight snippets built to be practical and easy to wire up.
 * **Fair pricing:** affordable snippets priced based on each one's value.
 * **Steady progress:** active development right now while the catalog and storefront take shape.
+
+#### Disclaimer: Might take a bit to get started...😛
