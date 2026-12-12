@@ -2,7 +2,7 @@
 
 > **Status:** In development — getting steady updates and new stuff added regularly. Expect first snippets in about **10–20 days**!
 
-### Progress
+## Progress
 - [x] Repo & GitHub Pages setup
 - [ ] Storefront layout (`index.html` & `style.css`)
 - [ ] Search & language filters (`script.js`)
@@ -16,4 +16,7 @@ This site will be a storefront for **modular, easy-to-use, zero-bloat code snipp
 * **Fair pricing:** affordable snippets priced based on each one's value.
 * **Steady progress:** active development right now while the catalog and storefront take shape.
 
-#### Disclaimer: Might take a bit to get started...😛
+---
+
+**Disclaimer:** Might take a bit to get started... 😛
+**Note from the Developer:** If you see this site, please check back often! 😄
