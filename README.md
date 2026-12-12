@@ -19,4 +19,5 @@ This site will be a storefront for **modular, easy-to-use, zero-bloat code snipp
 ---
 
 **Disclaimer:** Might take a bit to get started... 😛
+
 **Note from the Developer:** If you see this site, please check back often! 😄
