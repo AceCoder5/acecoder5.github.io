@@ -2,6 +2,12 @@
 
 > **Status:** In development — getting steady updates and new stuff added regularly. Expect first snippets in about **10–20 days**!
 
+### Progress
+- [x] Repo & GitHub Pages setup
+- [ ] Storefront layout (`index.html` & `style.css`)
+- [ ] Search & language filters (`script.js`)
+- [ ] First batch of snippets & checkout links
+
 ## About
 This site will be a storefront for **modular, easy-to-use, zero-bloat code snippets** you can drop and adapt into your own projects without dragging in heavy dependencies.
 
