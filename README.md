@@ -4,9 +4,9 @@
 
 ## Progress
 - [x] Repo & GitHub Pages setup
-- [ ] Storefront layout (`index.html` & `style.css`)
-- [ ] Search & language filters (`script.js`)
-- [ ] First batch of snippets & checkout links
+- [x] Storefront layout (`#181c24` / `#00F5FF` cards & responsive grid)
+- [ ] Search & language filters + preview toggle
+- [ ] First batch of snippets & live PayPal checkout links (placeholder data in place)
 
 ## About
 This site will be a storefront for **modular, easy-to-use, zero-bloat code snippets** you can drop and adapt into your own projects without dragging in heavy dependencies.
