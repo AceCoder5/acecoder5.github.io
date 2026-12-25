@@ -22,4 +22,4 @@ This site will be a storefront for **modular, easy-to-use, zero-bloat code snipp
 
 **Note from the Developer:** If you see this site, please check back often! 😄
 
-*Secret Message: The site is closer than you think 😉*
+*Secret Message: The site is closer than you think* 😉
